@@ -1,6 +1,6 @@
 city,country,temperature_c,feels_like_c,humidity_pct,weather_condition,weather_description,wind_speed_mps,recorded_at_utc
-Port Harcourt,NG,36.2,37.0,32,Clouds,overcast clouds,1.06,2026-12-29 14:15:00+00:00
-Nairobi,KE,25.62,25.39,44,Clouds,scattered clouds,6.17,2026-12-29 14:18:01+00:00
-Cairo,EG,19.42,18.38,37,Clouds,scattered clouds,5.66,2026-12-29 14:12:58+00:00
-London,GB,11.55,10.9,82,Rain,light rain,4.12,2026-12-29 14:17:44+00:00
-New York,US,5.52,0.7,69,Clear,clear sky,8.49,2026-12-29 14:21:05+00:00
+Port Harcourt,NG,27.73,31.03,77,Clouds,overcast clouds,3.74,2026-12-29 21:41:03+00:00
+Nairobi,KE,19.93,19.65,64,Clouds,broken clouds,3.09,2026-12-29 21:36:54+00:00
+Cairo,EG,14.42,13.14,47,Clear,clear sky,1.54,2026-12-29 21:39:40+00:00
+London,GB,10.84,10.17,84,Clouds,broken clouds,5.81,2026-12-29 21:35:23+00:00
+New York,US,6.67,2.76,64,Clouds,overcast clouds,6.69,2026-12-29 21:37:44+00:00

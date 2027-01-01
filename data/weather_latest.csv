@@ -1,6 +1,6 @@
 city,country,temperature_c,feels_like_c,humidity_pct,weather_condition,weather_description,wind_speed_mps,recorded_at_utc
-Port Harcourt,NG,34.2,37.83,47,Clouds,scattered clouds,1.39,2027-01-01 10:32:36+00:00
-Nairobi,KE,27.62,27.28,39,Clouds,scattered clouds,3.6,2027-01-01 10:30:05+00:00
-Cairo,EG,18.42,17.49,45,Clouds,few clouds,7.2,2027-01-01 10:24:36+00:00
-London,GB,3.66,-0.06,93,Rain,moderate rain,4.47,2027-01-01 10:31:27+00:00
-New York,US,1.85,-2.3,66,Clear,clear sky,4.47,2027-01-01 10:27:09+00:00
+Port Harcourt,NG,28.53,31.57,69,Clouds,few clouds,4.95,2027-01-01 19:18:39+00:00
+Nairobi,KE,22.62,22.61,64,Rain,light rain,4.12,2027-01-01 19:18:39+00:00
+Cairo,EG,13.42,12.57,67,Clear,clear sky,6.17,2027-01-01 19:14:11+00:00
+London,GB,2.37,-0.38,91,Clear,clear sky,2.68,2027-01-01 19:17:34+00:00
+New York,US,7.12,5.36,46,Clouds,broken clouds,2.57,2027-01-01 19:14:26+00:00
